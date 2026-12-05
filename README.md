@@ -1,12 +1,12 @@
 # Fatima Home Store Bedding Guides
 
-Free, practical bedding size charts and care guides for Pakistan, published by [Fatima Home Store](https://fatimahomestore.com/), a Karachi bedding manufacturer working since 2020. Everything on this page can be used directly here; the full illustrated guides live on our website, linked under each section.
+Free, practical bedding size charts and care guides for Pakistan, published by [Fatima Home Store](https://fatimahomestore.com/), a bedding manufacturer in Pakistan working since 2020, with its own factory in Karachi. Everything on this page can be used directly here; the full illustrated guides live on our website, linked under each section.
 
 Pakistani beds are sold by names like Double and Queen, but those names hide real measurements, and sizes are not fully standardised between furniture makers. The charts below use the standard sizes published in our [Bedsheet Size Guide in Pakistan](https://fatimahomestore.com/bedsheet-size-guide-in-pakistan/). Always measure your own mattress before ordering any bedding.
 
-## Bed and mattress sizes in Pakistan
+## Bed sizes in Pakistan (for bedsheets, duvets and bedding)
 
-| Bed Name | Mattress Size (inches) | Mattress Size (feet) | Mattress Size (cm) | Suits |
+| Bed Name | Bed Size (inches) | Bed Size (feet) | Bed Size (cm) | Suits |
 |---|---|---|---|---|
 | Single | 42 x 78 | 3.5 x 6.5 | 107 x 198 | One person, hostel and children's beds |
 | Double | 54 x 78 | 4.5 x 6.5 | 137 x 198 | One adult, or a couple in a small room |
@@ -73,7 +73,7 @@ The full comparison, with fill, warmth, care and price guidance: [Duck Feather v
 
 ## About Fatima Home Store
 
-Fatima Home Store is a bedding manufacturer based in Karachi, Pakistan, founded in 2020. We make pillows, duvets, comforters, bedsheets and bedding in our own factory, sell across Pakistan through our online store, and supply bulk and export orders for hotels and businesses.
+Fatima Home Store is a bedding manufacturer in Pakistan, founded in 2020, with its own factory in Karachi. We make pillows, duvets, comforters, bedsheets and bedding in our own factory, sell across Pakistan through our online store, and supply bulk and export orders for hotels and businesses.
 
 - Website: https://fatimahomestore.com/
 - Bedsheet size guide: https://fatimahomestore.com/bedsheet-size-guide-in-pakistan/
