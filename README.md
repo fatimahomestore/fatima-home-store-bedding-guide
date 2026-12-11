@@ -66,6 +66,7 @@ The full comparison, with fill, warmth, care and price guidance: [Duck Feather v
 **Cotton bedsheets**
 - Wash new cotton sheets before first use so they settle to their true size and feel.
 - Cotton breathes well in Pakistani summers and softens with washing.
+-  Keep two sets per bed: one on the bed, one in the wash.
 
 **Winter comforters**
 - Our Winter Comforter is machine washable, with box quilting that keeps the filling evenly spread wash after wash.
